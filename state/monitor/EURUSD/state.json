@@ -1,29 +1,16 @@
 {
   "symbol": "EURUSD",
-  "equity": 9756.866725013717,
+  "equity": 9836.594838839532,
   "peak_equity": 10000.0,
-  "last_bar": "2026-11-27 21:00:00+00:00",
+  "last_bar": "2026-11-30 07:00:00+00:00",
   "last_trained_bar": "2026-11-19 21:00:00+00:00",
-  "bars_since_train": 140,
-  "position": {
-    "direction": -1,
-    "lots": 0.31,
-    "entry": 1.0935432669448852,
-    "stop_loss": 1.0948792042646565,
-    "take_profit": 1.0908713923053428,
-    "entry_time": "2026-11-27 19:00:00+00:00",
-    "risk_amount": 47.92405691290779,
-    "bars_held": 3,
-    "score": -0.17831168243268644,
-    "confidence": 0.3766920006598515,
-    "initial_risk": 0.0013359373197712192,
-    "atr_at_entry": 0.0008906248798474794
-  },
+  "bars_since_train": 148,
+  "position": null,
   "pending": null,
   "risk": {
     "day_start_equity": 9756.866725013717,
-    "current_day": "2026-11-27",
-    "consecutive_losses": 1,
+    "current_day": "2026-11-30",
+    "consecutive_losses": 0,
     "cooldown_left": 0,
     "halted": false,
     "halt_reason": ""
@@ -448,6 +435,21 @@
       "cost": 4.18,
       "cost_r": 0.0896,
       "equity_after": 9756.87
+    },
+    {
+      "entry_time": "2026-11-27 19:00:00+00:00",
+      "exit_time": "2026-11-30 02:00:00+00:00",
+      "direction": -1,
+      "lots": 0.31,
+      "entry": 1.09354,
+      "exit": 1.09087,
+      "pnl": 79.73,
+      "r_multiple": 1.6636,
+      "exit_reason": "target",
+      "bars_held": 5,
+      "cost": 6.82,
+      "cost_r": 0.1423,
+      "equity_after": 9836.59
     }
   ],
   "started_at": "2026-08-21T05:25:26.270044+00:00"
