@@ -1,29 +1,16 @@
 {
   "symbol": "EURUSD",
-  "equity": 9865.077020173709,
+  "equity": 9901.472768512485,
   "peak_equity": 10000.0,
-  "last_bar": "2026-12-09 16:00:00+00:00",
+  "last_bar": "2026-12-10 06:00:00+00:00",
   "last_trained_bar": "2026-11-19 21:00:00+00:00",
-  "bars_since_train": 323,
-  "position": {
-    "direction": -1,
-    "lots": 0.32,
-    "entry": 1.0883061644363403,
-    "stop_loss": 1.0896334404196433,
-    "take_profit": 1.0856516124697344,
-    "entry_time": "2026-12-09 13:00:00+00:00",
-    "risk_amount": 49.1928314656941,
-    "bars_held": 4,
-    "score": -0.2778015387920584,
-    "confidence": 0.38904682696400955,
-    "initial_risk": 0.0013272759833029405,
-    "atr_at_entry": 0.0008848506555352938
-  },
+  "bars_since_train": 337,
+  "position": null,
   "pending": null,
   "risk": {
-    "day_start_equity": 9910.823310408645,
-    "current_day": "2026-12-09",
-    "consecutive_losses": 2,
+    "day_start_equity": 9901.472768512485,
+    "current_day": "2026-12-10",
+    "consecutive_losses": 1,
     "cooldown_left": 0,
     "halted": false,
     "halt_reason": ""
@@ -538,6 +525,36 @@
       "cost": 6.6,
       "cost_r": 0.1346,
       "equity_after": 9865.08
+    },
+    {
+      "entry_time": "2026-12-09 13:00:00+00:00",
+      "exit_time": "2026-12-09 19:00:00+00:00",
+      "direction": -1,
+      "lots": 0.32,
+      "entry": 1.08831,
+      "exit": 1.08565,
+      "pnl": 82.71,
+      "r_multiple": 1.6813,
+      "exit_reason": "target",
+      "bars_held": 6,
+      "cost": 6.08,
+      "cost_r": 0.1236,
+      "equity_after": 9947.78
+    },
+    {
+      "entry_time": "2026-12-09 20:00:00+00:00",
+      "exit_time": "2026-12-09 23:00:00+00:00",
+      "direction": -1,
+      "lots": 0.22,
+      "entry": 1.08807,
+      "exit": 1.09009,
+      "pnl": -46.31,
+      "r_multiple": -0.9503,
+      "exit_reason": "stop",
+      "bars_held": 3,
+      "cost": 4.84,
+      "cost_r": 0.0993,
+      "equity_after": 9901.47
     }
   ],
   "started_at": "2026-08-21T05:25:26.270044+00:00"
