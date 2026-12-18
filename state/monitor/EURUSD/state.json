@@ -2,11 +2,17 @@
   "symbol": "EURUSD",
   "equity": 9978.953386986708,
   "peak_equity": 10000.0,
-  "last_bar": "2026-12-18 11:00:00+00:00",
+  "last_bar": "2026-12-18 17:00:00+00:00",
   "last_trained_bar": "2026-11-19 21:00:00+00:00",
-  "bars_since_train": 485,
+  "bars_since_train": 491,
   "position": null,
-  "pending": null,
+  "pending": {
+    "direction": -1,
+    "atr": 0.0012362370727236444,
+    "score": -0.17500822022623547,
+    "confidence": 0.41313388573740445,
+    "decided_at": "2026-12-18 17:00:00+00:00"
+  },
   "risk": {
     "day_start_equity": 9978.953386986708,
     "current_day": "2026-12-18",
